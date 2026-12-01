@@ -64,13 +64,15 @@
   }
 
   .wrap {
-    min-height: 100dvh;
+    height: 100dvh;
+    min-height: 540px;
     max-width: 1240px;
     margin: 0 auto;
     padding: calc(8px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) calc(10px + env(safe-area-inset-left));
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 6px;
+    overflow: hidden;
   }
 
   /* ── 상단 슬림 바 ───────────────────────── */
@@ -188,19 +190,19 @@
   .headline .dot { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--brand); }
   .headline span:last-child { overflow: hidden; text-overflow: ellipsis; }
 
-  /* ── 카드 그리드 (한 화면 6개) ─────────────── */
+  /* ── 카드 그리드 (한 화면 8개 · 2x4) ─────────────── */
   .grid {
-    flex: 0 0 auto;
+    flex: 1 1 0;
+    min-height: 0;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: minmax(176px, auto);
-    align-content: start;
-    gap: 8px;
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 7px;
   }
   @media (min-width: 760px) {
     .grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-auto-rows: minmax(136px, auto);
+      grid-template-rows: repeat(4, minmax(0, 1fr));
       gap: 10px 14px;
     }
     .wrap { max-width: 980px; gap: 10px; padding: calc(12px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left)); }
@@ -236,8 +238,8 @@
     min-height: 0;
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 10px 10px 8px 13px;
+    gap: 4px;
+    padding: 8px 9px 7px 11px;
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -249,11 +251,6 @@
     color: inherit;
     -webkit-tap-highlight-color: transparent;
     transition: border-color .14s ease, transform .14s ease;
-  }
-  .card[data-id="daangn-peso"],
-  .card[data-id="agoda-amiana-camranh"] {
-    grid-column: 1 / -1;
-    min-height: 96px;
   }
   .card::before {
     content: "";
