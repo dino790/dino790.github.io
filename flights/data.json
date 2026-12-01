@@ -101,6 +101,20 @@
       "observed_at": "2026-11-17T22:11:00+09:00",
       "source": "당근마켓",
       "note": "00~07시는 알림 보류. 구권·군표·수집용은 제외."
+    },
+    {
+      "id": "agoda-amiana-camranh",
+      "category": "아고다 숙소",
+      "country": "VN",
+      "title": "아미아나 리조트 깜란 (2박)",
+      "target": "조식포함 · 가격변동 추적",
+      "status": "watch",
+      "latest_value": "698,752원",
+      "latest_label": "디럭스 가든뷰 트윈 · 1박 349,376원 (세금·조석식 포함)",
+      "observed_at": "2026-12-01T23:58:00+09:00",
+      "source": "아고다",
+      "url": "https://www.agoda.com/ko-kr/amiana-resort-cam-ranh/hotel/cam-ranh-vn.html?checkIn=2027-01-21&los=2&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
+      "note": "2027.01.21~23(2박) 성인2·소아1(9세) 세금포함 총액. 무료취소(~12/7) 762,304원 / 씨뷰 798,230원."
     }
   ]
 }
