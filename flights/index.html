@@ -282,6 +282,30 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 100'%3E%3Crect width='150' height='100' fill='%23DA251D'/%3E%3Cpolygon points='90,22 96.5,41.5 117,41.5 100.5,53.5 106.8,73 90,61 73.2,73 79.5,53.5 63,41.5 83.5,41.5' fill='%23FFFF00'/%3E%3C/svg%3E");
   }
   .card > * { position: relative; z-index: 1; }
+  .card > .rank-wm {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-52%);
+    z-index: 0;
+    font-size: clamp(56px, 8.5vh, 90px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -.05em;
+    font-variant-numeric: tabular-nums;
+    pointer-events: none;
+    user-select: none;
+    color: var(--muted);
+    opacity: .11;
+  }
+  .card > .rank-wm[data-rank="1"] {
+    color: var(--brand);
+    opacity: .14;
+  }
+  @media (prefers-color-scheme: dark) {
+    .card > .rank-wm { opacity: .15; }
+    .card > .rank-wm[data-rank="1"] { opacity: .20; }
+  }
   .card[data-status="hit"]::before { background: var(--ok); }
   .card[data-status="waiting"]::before { background: var(--wait); }
   .card[data-status="idle"]::before { background: var(--idle); }
@@ -634,13 +658,50 @@
     return "";
   }
 
-  function cardHTML(item, idx) {
+  function parsePrice(val) {
+    var m = String(val || "").match(/[\d,]+(?=원)/);
+    if (!m) m = String(val || "").match(/[\d,]{4,}/);
+    if (!m) return Infinity;
+    var n = parseInt(m[0].replace(/,/g, ""), 10);
+    return isNaN(n) ? Infinity : n;
+  }
+
+  function destOf(item) {
+    var m = String(item.id || "").match(/^([a-z]+)-/i);
+    return m ? m[1].toLowerCase() : "";
+  }
+
+  function computeRanks(list) {
+    var groups = {};
+    list.forEach(function (item, i) {
+      var d = destOf(item);
+      if (!d) return;
+      if (!groups[d]) groups[d] = [];
+      groups[d].push({ idx: i, price: parsePrice(item.latest_value) });
+    });
+    var ranks = {};
+    Object.keys(groups).forEach(function (d) {
+      var arr = groups[d].slice().sort(function (a, b) { return a.price - b.price; });
+      if (arr.length < 2 || !isFinite(arr[0].price)) return;
+      var minPrice = arr[0].price;
+      arr.forEach(function (entry) {
+        if (!isFinite(entry.price)) return;
+        ranks[entry.idx] = entry.price === minPrice ? 1 : 2;
+      });
+    });
+    return ranks;
+  }
+
+  function cardHTML(item, idx, rank) {
     var st = statusOf(item);
     var ct = countryOf(item);
     var html = '<article class="card" role="button" tabindex="0" aria-haspopup="dialog" data-status="' + st + '"' +
       (ct ? ' data-country="' + escapeHTML(ct) + '"' : '') +
       ' data-idx="' + idx + '" aria-label="' +
       escapeHTML((item.title || "감시 항목") + " 상세 보기") + '">';
+    if (rank) {
+      html += '<span class="rank-wm" data-rank="' + rank + '" aria-hidden="true">' + rank + "</span>";
+    }
     html += '<div class="card-top"><h2 class="title">' +
       (item.icon ? '<span class="icon" aria-hidden="true">' + escapeHTML(item.icon) + "</span>" : "") +
       escapeHTML(item.title) + "</h2>";
@@ -687,7 +748,10 @@
       grid.innerHTML = '<div class="notice"><strong>감시 항목이 없습니다</strong>data.json 의 items 배열을 확인하세요.</div>';
       return;
     }
-    grid.innerHTML = items.map(cardHTML).join("");
+    var ranks = computeRanks(items);
+    grid.innerHTML = items.map(function (item, idx) {
+      return cardHTML(item, idx, ranks[idx]);
+    }).join("");
   }
 
   /* ── 상세 시트 ───────────────────────────── */
