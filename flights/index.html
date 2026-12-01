@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
-<title>✈️ 3국 항공권 대시보드</title>
+<title>✈️ 여행 대시보드</title>
 <style>
   :root {
     --bg: #f4f5f7;
@@ -249,6 +249,10 @@
     color: inherit;
     -webkit-tap-highlight-color: transparent;
     transition: border-color .14s ease, transform .14s ease;
+  }
+  .card[data-id="daangn-peso"] {
+    grid-column: 1 / -1;
+    min-height: 96px;
   }
   .card::before {
     content: "";
@@ -546,7 +550,7 @@
 <body>
 <div class="wrap">
   <header class="bar">
-    <h1><span class="mark" aria-hidden="true">✈️</span> 3국 항공권 <span style="font-weight:600;color:var(--muted);font-size:12px;">세부·푸꾸옥·나트랑</span></h1>
+    <h1><span class="mark" aria-hidden="true">✈️</span> 여행 <span style="font-weight:600;color:var(--muted);font-size:12px;">세부·푸꾸옥·나트랑·페소</span></h1>
     <div class="bar-actions">
       <a class="nav-link" href="../">← 전체</a>
       <button class="refresh" id="refresh" type="button" aria-label="새로고침">
@@ -696,6 +700,7 @@
     var st = statusOf(item);
     var ct = countryOf(item);
     var html = '<article class="card" role="button" tabindex="0" aria-haspopup="dialog" data-status="' + st + '"' +
+      (item.id ? ' data-id="' + escapeHTML(item.id) + '"' : '') +
       (ct ? ' data-country="' + escapeHTML(ct) + '"' : '') +
       ' data-idx="' + idx + '" aria-label="' +
       escapeHTML((item.title || "감시 항목") + " 상세 보기") + '">';
