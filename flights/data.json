@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T12:12:00+09:00",
+  "updated_at": "2026-12-20T00:08:00+09:00",
   "updated_by": "Pickle 자동 점검",
-  "headline": "아미아나 나짱(1/22 388,411원↓) · 깜란(1/20 372,429원↓ · 1/21 373,955원↓)",
+  "headline": "아미아나 나짱(1/22 458,957원↑) · 깜란(1/20 409,127원↑ · 1/21 408,896원↑)",
   "items": [
     {
       "id": "amiana-nt-0120",
@@ -13,9 +13,9 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "398,987원",
-      "latest_label": "프리미어 디럭스 가든뷰 킹/트윈 빌라 · 환불불가 (무료취소 413,781원)",
-      "observed_at": "2026-12-19T12:07:00+09:00",
+      "latest_value": "403,923원",
+      "latest_label": "프리미어 디럭스 가든뷰 킹/트윈 빌라 · 환불불가 (무료취소 413,568원)",
+      "observed_at": "2026-12-20T00:04:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-nha-trang/hotel/nha-trang-vn.html?checkIn=2027-01-20&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
       "note": "조식 포함 · 세금/수수료 포함. 예약 무료 취소(~12/29) 413,781원. AGODA_SPONSORED 쿠폰 -16,828원 적용, 각 1실 남음. 특가 3(310,441원)은 최대 인원 초과로 제외."
@@ -30,9 +30,9 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "458,707원",
+      "latest_value": "458,561원",
       "latest_label": "디럭스 가든뷰 트윈/킹(아동 테마룸) · 환불불가",
-      "observed_at": "2026-12-19T12:07:00+09:00",
+      "observed_at": "2026-12-20T00:04:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-nha-trang/hotel/nha-trang-vn.html?checkIn=2027-01-21&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
       "note": "조식 포함 · 세금/수수료 포함. AGODA_SPONSORED 쿠폰 -12,327원 적용 기준. 당사 각 1실 남음."
@@ -47,12 +47,12 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "388,411원",
-      "latest_label": "디럭스 오션뷰 킹룸(아동 테마룸) · 환불불가 (-80,416원↓)",
-      "observed_at": "2026-12-19T12:03:00+09:00",
+      "latest_value": "458,957원",
+      "latest_label": "디럭스 가든뷰 트윈/킹(아동 테마룸) · 환불불가 (+70,546원↑)",
+      "observed_at": "2026-12-20T00:03:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-nha-trang/hotel/nha-trang-vn.html?checkIn=2027-01-22&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
-      "note": "조식 포함 · 세금/수수료 포함. AGODA_SPONSORED 쿠폰 -13,654원 적용, 1실 남음. 디럭스 가든뷰 트윈룸(아동 테마룸)은 468,165원."
+      "note": "조식 포함 · 세금/수수료 포함. AGODA_SPONSORED 쿠폰 -12,077원 적용, 각 1실 남음."
     },
     {
       "id": "amiana-nt-0123",
@@ -64,9 +64,9 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "454,562원",
+      "latest_value": "454,416원",
       "latest_label": "디럭스 가든뷰 트윈/킹(아동 테마룸) · 환불불가",
-      "observed_at": "2026-12-19T12:02:00+09:00",
+      "observed_at": "2026-12-20T00:03:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-nha-trang/hotel/nha-trang-vn.html?checkIn=2027-01-23&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
       "note": "조식 포함 · 세금/수수료 포함. AGODA_SPONSORED 쿠폰 -16,472원 적용, 각 1실 남음."
@@ -98,12 +98,12 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "372,429원",
-      "latest_label": "디럭스 씨뷰 트윈 · 조식+석식 포함 · 환불불가 (-36,747원↓)",
-      "observed_at": "2026-12-19T12:10:00+09:00",
+      "latest_value": "409,127원",
+      "latest_label": "디럭스 씨뷰 트윈 · 조식+석식 포함 · 환불불가 (+36,698원↑)",
+      "observed_at": "2026-12-20T00:05:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-cam-ranh/hotel/cam-ranh-vn.html?checkIn=2027-01-20&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
-      "note": "AGODA_SPONSORED 쿠폰 -11,863원 적용, 당사 1실 남음. 조식만 포함 467,814원. 특가 3(237,734원)·특가 4(279,316원)는 최대 인원 초과로 제외."
+      "note": "당사 1실 남음. 조식만 포함 425,768원. 가든뷰(아동 테마룸) 조식+석식 420,796원."
     },
     {
       "id": "amiana-cr-0121",
@@ -115,12 +115,12 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "373,955원",
-      "latest_label": "디럭스 씨뷰 트윈 · 조식+석식 포함 · 환불불가 (-35,165원↓)",
-      "observed_at": "2026-12-19T12:09:00+09:00",
+      "latest_value": "408,896원",
+      "latest_label": "디럭스 씨뷰 트윈 · 조식+석식 포함 · 환불불가 (+34,941원↑)",
+      "observed_at": "2026-12-20T00:04:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-cam-ranh/hotel/cam-ranh-vn.html?checkIn=2027-01-21&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
-      "note": "AGODA_SPONSORED 쿠폰 -10,337원 적용, 당사 1실 남음. 조식만 포함 467,545원 / 씨뷰 킹룸(조식+석식) 401,027원."
+      "note": "당사 1실 남음. 조식만 포함 425,579원. 가든뷰(아동 테마룸) 조식+석식 422,269원."
     },
     {
       "id": "amiana-cr-0122",
@@ -132,9 +132,9 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "811,664원",
+      "latest_value": "811,406원",
       "latest_label": "Deluxe Room · 조식 포함 · 환불불가",
-      "observed_at": "2026-12-19T12:09:00+09:00",
+      "observed_at": "2026-12-20T00:07:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-cam-ranh/hotel/cam-ranh-vn.html?checkIn=2027-01-22&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
       "note": "AGODA_SPONSORED 쿠폰 -22,497원 적용, 객실 종류 4개 마감, 당사 1실 남음. 세금/수수료 포함."
@@ -149,9 +149,9 @@
       "status": "watching",
       "status_label": "감시 중",
       "condition": "조식포함 · 일자별 1박 최저가",
-      "latest_value": "794,038원",
+      "latest_value": "793,780원",
       "latest_label": "Deluxe Room · 조식 포함 · 환불불가",
-      "observed_at": "2026-12-19T12:08:00+09:00",
+      "observed_at": "2026-12-20T00:07:00+09:00",
       "source": "아고다",
       "url": "https://www.agoda.com/ko-kr/amiana-resort-cam-ranh/hotel/cam-ranh-vn.html?checkIn=2027-01-23&los=1&adults=2&children=1&childages=9&rooms=1&currencyCode=KRW",
       "note": "AGODA_SPONSORED 쿠폰 -40,123원 적용, 당사 1실 남음. 세금/수수료 포함."
